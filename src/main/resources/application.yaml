@@ -1,0 +1,11 @@
+mybatis-plus:
+  global-config:
+    db-config:
+      table-underline: true
+      logic-delete-field: isDeleted
+      logic-not-delete-value: 0
+      logic-delete-value: 1
+  mapper-locations: classpath*:/mapper/*.xml
+  type-handlers-package: com.geovis.resourcemanagement.handler
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
