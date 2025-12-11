@@ -9,3 +9,100 @@ mybatis-plus:
   type-handlers-package: com.geovis.resourcemanagement.handler
   configuration:
     log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+  server:
+    port: 8081
+
+  spring:
+    main:
+      banner-mode: off
+    application:
+      name:mcp-server
+  
+
+  spring.ai.mcp.server.enabled=true
+  spring.ai.mcp.server.stdio=false
+  spring.ai.mcp.server.name=student-management-server
+  spring.ai.mcp.server.version=1.0.0
+  spring.ai.mcp.server.type=SYNC
+  spring.ai.mcp.server.sse.endpoint=/sse
+  spring.ai.mcp.server.sse-message-endpoint=/mcp/message
+  
+  
+  
+  # Change notifications
+  spring.ai.mcp.server.resource-change-notification=true
+  spring.ai.mcp.server.tool-change-notification=true
+  spring.ai.mcp.server.prompt-change-notification=true
+  #
+  #
+  
+  
+  # deepseek V3
+  spring.ai.openai.enabled=true
+  #spring.ai.openai.base-url=https://ds.ai-galaxy.com:8001
+  #spring.ai.openai.api-key=tk-14e7ff5250504c01ab26c9bf73f412fe
+  #spring.ai.openai.chat.options.model=qwq-32b
+  spring.ai.openai.base-url=https://dashscope.aliyuncs.com/compatible-mode
+  spring.ai.openai.api-key=sk-c164b24fbdcb424cb160a962a48b81c6
+  spring.ai.openai.chat.options.model=qwen2.5-32b-instruct
+  spring.ai.openai.enable-auto-tool-choice=true
+  spring.ai.openai.embedding.enabled=false
+  #
+  #spring.ai.ollama.chat.enabled=true
+  #spring.ai.ollama.base-url=http://10.215.57.228:11434
+  #spring.ai.ollama.chat.options.model=qwq
+  #
+  #spring.ai.ollama.embedding.enabled=false
+  
+  #spring.autoconfigure.exclude=org.springframework.ai.autoconfigure.openai.OpenAiAutoConfiguration
+  
+  logging.level.org.springframework.ai=DEBUG
+  logging.level.org.springframework.web=TRACE
+  spring.mvc.log-request-details=true  spring.ai.mcp.server.enabled=true
+  spring.ai.mcp.server.stdio=false
+  spring.ai.mcp.server.name=student-management-server
+  spring.ai.mcp.server.version=1.0.0
+  spring.ai.mcp.server.type=SYNC
+  spring.ai.mcp.server.sse.endpoint=/sse
+  spring.ai.mcp.server.sse-message-endpoint=/mcp/message
+  
+  
+  
+  # Change notifications
+  spring.ai.mcp.server.resource-change-notification=true
+  spring.ai.mcp.server.tool-change-notification=true
+  spring.ai.mcp.server.prompt-change-notification=true
+  #
+  #
+  
+  
+  # deepseek V3
+  spring.ai.openai.enabled=true
+  #spring.ai.openai.base-url=https://ds.ai-galaxy.com:8001
+  #spring.ai.openai.api-key=tk-14e7ff5250504c01ab26c9bf73f412fe
+  #spring.ai.openai.chat.options.model=qwq-32b
+  spring.ai.openai.base-url=https://dashscope.aliyuncs.com/compatible-mode
+  spring.ai.openai.api-key=sk-c164b24fbdcb424cb160a962a48b81c6
+  spring.ai.openai.chat.options.model=qwen2.5-32b-instruct
+  spring.ai.openai.enable-auto-tool-choice=true
+  spring.ai.openai.embedding.enabled=false
+  #
+  #spring.ai.ollama.chat.enabled=true
+  #spring.ai.ollama.base-url=http://10.215.57.228:11434
+  #spring.ai.ollama.chat.options.model=qwq
+  #
+  #spring.ai.ollama.embedding.enabled=false
+
+  #spring.autoconfigure.exclude=org.springframework.ai.autoconfigure.openai.OpenAiAutoConfiguration
+
+  logging:
+    level:
+      org:
+        springframework:
+          ai: DEBUG
+          web: TRACE
+
+
+
+  spring.mvc.log-request-details=true
